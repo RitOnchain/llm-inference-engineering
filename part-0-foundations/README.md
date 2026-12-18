@@ -1,0 +1,27 @@
+**[🏠 Home](../README.md)** · **[🧮 Formulas](../formulas.md)** · **[📖 Glossary](../glossary.md)** · **[📋 Cheat sheets](../cheat-sheets.md)**
+
+# Part 0: Complete Mathematical & Computer Architecture Foundations from Scratch
+
+<sub>PART 0 • ABSOLUTE ZERO → 1</sub>
+
+Every vector, matrix multiply, floating-point bit, softmax proof, Transformer equation, Roofline bound, and queueing law derived from first principles.
+
+[![Claude: Explain simply](https://img.shields.io/badge/Claude-Explain_simply-d97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20am%20a%20complete%20beginner%20learning%20LLM%20inference%20engineering.%20Assume%20I%20have%20no%20engineering%20degree.%20Use%20very%20simple%20words%20and%20short%20sentences%2C%20and%20define%20every%20term%20and%20symbol%20the%20first%20time%20you%20use%20it.%20Explain%20this%20step%20by%20step%3A%20what%20it%20is%2C%20why%20it%20matters%2C%20a%20real-life%20analogy%2C%20then%20a%20tiny%20example%20with%20small%20numbers.%20Topic%3A%20%22Part%200%3A%20Complete%20Mathematical%20%26%20Computer%20Architecture%20Foundations%20from%20Scratch%22%20%28LLM%20inference%20engineering%20handbook%29.%20The%20text%20says%3A%20%22Every%20vector%2C%20matrix%20multiply%2C%20floating-point%20bit%2C%20softmax%20proof%2C%20Transformer%20equation%2C%20Roofline%20bound%2C%20and%20queueing%20law%20derived%20from%20first%20principles.%20Sections%3A%20Linear%20Algebra%20from%20Zero%3A%20Scalars%2C%20Vectors%2C%20Matrices%2C%20GEMV%20vs.%20GEMM%3B%20Probability%2C%20Information%20Theory%20%26%20Sampling%20Mathematics%3B%20Computer%20Numbers%20%26%20Floating-Point%20Arithmetic%20from%20Zero%3B%20Transformer%20Architecture%20Mathematics%20from%20Scratch%3B%20Hardware%2C%20Roofline%2C%20Collective%20Communication%20%26%20Queueing%20Mathematics%22) [![ChatGPT: Explain simply](https://img.shields.io/badge/ChatGPT-Explain_simply-10a37f?style=flat-square)](https://chatgpt.com/?q=I%20am%20a%20complete%20beginner%20learning%20LLM%20inference%20engineering.%20Assume%20I%20have%20no%20engineering%20degree.%20Use%20very%20simple%20words%20and%20short%20sentences%2C%20and%20define%20every%20term%20and%20symbol%20the%20first%20time%20you%20use%20it.%20Explain%20this%20step%20by%20step%3A%20what%20it%20is%2C%20why%20it%20matters%2C%20a%20real-life%20analogy%2C%20then%20a%20tiny%20example%20with%20small%20numbers.%20Topic%3A%20%22Part%200%3A%20Complete%20Mathematical%20%26%20Computer%20Architecture%20Foundations%20from%20Scratch%22%20%28LLM%20inference%20engineering%20handbook%29.%20The%20text%20says%3A%20%22Every%20vector%2C%20matrix%20multiply%2C%20floating-point%20bit%2C%20softmax%20proof%2C%20Transformer%20equation%2C%20Roofline%20bound%2C%20and%20queueing%20law%20derived%20from%20first%20principles.%20Sections%3A%20Linear%20Algebra%20from%20Zero%3A%20Scalars%2C%20Vectors%2C%20Matrices%2C%20GEMV%20vs.%20GEMM%3B%20Probability%2C%20Information%20Theory%20%26%20Sampling%20Mathematics%3B%20Computer%20Numbers%20%26%20Floating-Point%20Arithmetic%20from%20Zero%3B%20Transformer%20Architecture%20Mathematics%20from%20Scratch%3B%20Hardware%2C%20Roofline%2C%20Collective%20Communication%20%26%20Queueing%20Mathematics%22)
+
+| # | Section | What's inside |
+|---|---|---|
+| **0.1** | **[Linear Algebra from Zero: Scalars, Vectors, Matrices, GEMV vs. GEMM](0.1-linear-algebra.md)** | Scalars, Vectors, Matrices, and Tensors · The Dot Product: Measuring Alignment Between Two Vectors · Matrix-Vector (GEMV) vs. Matrix-Matrix (GEMM) Multiplication & The 2MNK Law |
+| **0.2** | **[Probability, Information Theory & Sampling Mathematics](0.2-probability-and-sampling.md)** | Softmax, Numerical Overflow, and Online Safe Softmax · Temperature, Top-K, Top-P (Nucleus), and Min-P Sampling · Cross-Entropy, Perplexity, and KL Divergence (Quantization Quality Metrics) · Complete Mathematical Proof: Why Speculative Rejection Sampling Is 100% Lossless |
+| **0.3** | **[Computer Numbers & Floating-Point Arithmetic from Zero](0.3-floating-point-and-quantization-math.md)** | IEEE-754 Floating-Point Anatomy: Sign, Exponent, and Mantissa · Quantization Equations: Symmetric, Affine, and Microscaling (MXFP4 / NVFP4) |
+| **0.4** | **[Transformer Architecture Mathematics from Scratch](0.4-transformer-math.md)** | 1. Tokenization & Embedding Lookup · 2. LayerNorm vs. RMSNorm · 3. Rotary Position Embeddings (RoPE) · 4. Scaled Dot-Product Attention, MHA, GQA, MQA, and Multi-Head Latent Attention (MLA) · 5. SwiGLU Feed-Forward Network & Mixture-of-Experts (MoE) Routing Math |
+| **0.5** | **[Hardware, Roofline, Collective Communication & Queueing Mathematics](0.5-hardware-roofline-and-queueing.md)** | The Roofline Model & Critical Batch Size Derivation · Exact KV Cache Memory Formula · Distributed Collective Communication Volume Equations · Queueing Theory & Little's Law for Production Capacity Planning |
+
+---
+
+<div align="center">
+
+[![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/llm-inference-engineering?style=for-the-badge&logo=github&label=Star&color=d97757)](https://github.com/RitOnchain/llm-inference-engineering)
+
+<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · [Report a mistake](https://github.com/RitOnchain/llm-inference-engineering/issues/new/choose)</sub>
+
+</div>

@@ -1,0 +1,18 @@
+name: checks
+on:
+  push:
+  pull_request:
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Links, images, anchors and button pairs
+        run: python scripts/check.py
+      - name: Re-run every worked example
+        run: python calculators/inference_math.py
+      - name: Code files compile
+        run: python -m py_compile calculators/inference_math.py code/chunked_prefill_scheduler.py scripts/check.py scripts/banner.py
